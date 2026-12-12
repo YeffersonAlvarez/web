@@ -60,7 +60,6 @@ canvas {
     transition: opacity 0.25s ease;
 }
 
-/* Glow extra cuando es visible */
 #sphere-text.visible {
     text-shadow: 
         0 0 10px #aaddff,
